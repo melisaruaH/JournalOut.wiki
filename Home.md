@@ -30,7 +30,8 @@ User : provides User management
 
 ![image](https://github.com/melisaruaH/JournalOut/assets/149987428/7f6017a8-db66-4929-b106-bc1185e845de)
 
-El diagrama contiene las clases usadas o creadas manualmente, estas clases no tienen una composición directa, ya que su relación se ve materializa en el modelo de datos
+
+The diagram only models the classes created manually, this classes doesn't have an aggregation relationship, because their relationships is materialized in the data model as a foreign key.
 
 ##  Corporate Image
 
