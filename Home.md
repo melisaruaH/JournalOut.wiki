@@ -37,3 +37,7 @@ El diagrama contiene las clases usadas o creadas manualmente, estas clases no ti
 ![image](https://github.com/melisaruaH/JournalOut/assets/149987428/6ac1bec8-f006-430d-9cc4-25d7eba3bee4)
 
 ![image](https://github.com/melisaruaH/JournalOut/assets/149987428/82f9ad0a-c045-4aa1-b84c-114ff3c79995)
+
+## 
+
+
