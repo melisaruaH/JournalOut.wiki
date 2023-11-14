@@ -10,3 +10,20 @@ Welcome to the JournalOut wiki!
 
 
 ## Component diagram
+
+![image](https://github.com/melisaruaH/JournalOut/assets/149987428/a50e3a17-3423-42cc-8c1c-90a0f8b85fd1)
+
+The system has a client server architecture where a web client interacts with a web server developed using Django and deployed with Google Cloud Compute Engine.
+
+The Django server is composed of 4 main components:
+
+Authentication: Provides user authentication service
+Journals: provides Journal management
+AI : connects with OpenAI services and allows to interact with tem
+User : provides User management
+
+### Data Model
+
+![image](https://github.com/melisaruaH/JournalOut/assets/149987428/08fb694c-fbc3-4892-9785-6d1f620e73f6)
+
+
